@@ -35,6 +35,7 @@ My approach starts with the physical process: equipment, material and energy bal
 | Project | Description |
 |---|---|
 | [HX Fouling Forecasting](https://github.com/joelsansana/hx-fouling-forecasting) | Multi-step batch heat exchanger fouling forecasting using PLS, SVR, GPR and hybrid mechanistic models; Monte Carlo uncertainty estimation and reproducible synthetic-data experiments |
+| [Beer Fermentation Case Study](https://github.com/joelsansana/beer-fermentation) | Synthetic batch monitoring in Python: distinguishes a slow fermentation from a lower final conversion, with a plant pilot plan for operators and quality teams |
 | [Hybrid Modeling](https://github.com/joelsansana/Hybrid-Modeling) | Combining mechanistic and data-driven model structures |
 | [Hybrid Transfer Learning](https://github.com/joelsansana/Hybrid-Transfer-Learning) | Transfer of hybrid models |
 | [Information Assessment](https://github.com/joelsansana/Information-Assessment) | Information-quality assessment for hybrid modelling |
